@@ -24,7 +24,7 @@ I'm Thien
 
 :hourglass_flowing_sand: Loading...
 
-[![Anurag's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=npq-thien&theme=tokyonight&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+<!-- [![Anurag's GitHub stats](https://github-readme-stats-sigma-five.vercel.app/api?username=npq-thien&theme=tokyonight&show_icons=true)](https://github.com/anuraghazra/github-readme-stats) -->
 
 #### 🔧 Languages
 
